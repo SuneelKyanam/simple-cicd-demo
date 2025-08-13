@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2b7a78;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #17252a;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .event {
+            background: white;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .event h3 {
+            margin: 0;
+            color: #2b7a78;
+        }
+
+        button {
+            background-color: #3aafa9;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2b7a78;
+        }
+
+        footer {
+            background: #17252a;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Event Management Portal</h1>
+    </header>
+
+    <nav>
+        <a href="#upcoming-events">Upcoming Events</a>
+        <a href="#book-ticket">Book Tickets</a>
+        <a href="#admin">Admin Panel</a>
+    </nav>
+
+    <section id="upcoming-events">
+        <h2>Upcoming Events</h2>
+        <div class="event">
+            <h3>Music Festival 2025</h3>
+            <p>Date: 25th September 2025</p>
+            <p>Location: Central Park</p>
+            <button>View Details</button>
+        </div>
+        <div class="event">
+            <h3>Tech Conference 2025</h3>
+            <p>Date: 10th October 2025</p>
+            <p>Location: Grand Hotel</p>
+            <button>View Details</button>
+        </div>
+    </section>
+
+    <section id="book-ticket">
+        <h2>Book Your Tickets</h2>
+        <form>
+            <label for="event">Select Event:</label><br>
+            <select id="event" name="event">
+                <option>Music Festival 2025</option>
+                <option>Tech Conference 2025</option>
+            </select><br><br>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="tickets">Number of Tickets:</label><br>
+            <input type="number" id="tickets" name="tickets" min="1" required><br><br>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="admin">
+        <h2>Admin Panel</h2>
+        <p>Only authorized users can manage events here.</p>
+        <button>Login as Admin</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Event Management Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
